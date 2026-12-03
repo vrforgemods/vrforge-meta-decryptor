@@ -91,18 +91,6 @@ VRForge provides a streamlined interface for developers and researchers who need
 
 ---
 
-## 📂 Project Structure
-
-```text
-vrforge-meta-decryptor/
-├── src/
-├── assets/
-├── README.md
-└── Cargo.toml
-```
-
----
-
 ## ⚠️ Disclaimer
 
 VRForge is intended for educational, research, and authorized development purposes.
