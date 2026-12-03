@@ -1,108 +1,100 @@
 # VRForge Metadata Decryptor
 
-\<p align="center">
-&#x20; \<img src=".github/assets/vrforge-banner.png" alt="VRForge Metadata Decryptor" width="100%">
-\</p>
+<p align="center">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png?v8" width="75" alt="Rocket">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f47e.png?v8" width="75" alt="Alien">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4bb.png?v8" width="75" alt="Laptop">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Advanced Unity IL2CPP Metadata Tools for Android APKs\</strong>
-&#x20; \<br>
-&#x20; Extract. Analyze. Understand.
-\</p>
+<h1 align="center">VRForge Metadata Decryptor</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows-7C5CFF?style=for-the-badge](https://img.shields.io/badge/Platform-Windows-7C5CFF?style=for-the-badge)" alt="Windows">
-&#x20; \<img src="[https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge](https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge)" alt="Rust">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Open%20Source-00C896?style=for-the-badge](https://img.shields.io/badge/Project-Open%20Source-00C896?style=for-the-badge)" alt="Open Source">
-\</p>
+<p align="center">
+  <strong>Unity IL2CPP Metadata Extraction & Analysis</strong>
+  <br>
+  Extract. Analyze. Explore.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/vrforge/vrforge-meta-decryptor/stargazers](https://github.com/vrforge/vrforge-meta-decryptor/stargazers)">
-&#x20;   \<img src="[https://img.shields.io/github/stars/vrforge/vrforge-meta-decryptor?style=for-the-badge&color=7C5CFF](https://img.shields.io/github/stars/vrforge/vrforge-meta-decryptor?style=for-the-badge\&color=7C5CFF)" alt="Stars">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/vrforge/vrforge-meta-decryptor/network/members](https://github.com/vrforge/vrforge-meta-decryptor/network/members)">
-&#x20;   \<img src="[https://img.shields.io/github/forks/vrforge/vrforge-meta-decryptor?style=for-the-badge&color=00C896](https://img.shields.io/github/forks/vrforge/vrforge-meta-decryptor?style=for-the-badge\&color=00C896)" alt="Forks">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows-7C5CFF?style=for-the-badge" alt="Windows">
+  <img src="https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge" alt="Rust">
+  <img src="https://img.shields.io/badge/Open%20Source-Yes-00C896?style=for-the-badge" alt="Open Source">
+</p>
+
+<p align="center">
+  <a href="https://github.com/vrforge/vrforge-meta-decryptor/stargazers">
+    <img src="https://img.shields.io/github/stars/vrforge/vrforge-meta-decryptor?style=for-the-badge&color=7C5CFF" alt="GitHub Stars">
+  </a>
+  <a href="https://github.com/vrforge/vrforge-meta-decryptor/network/members">
+    <img src="https://img.shields.io/github/forks/vrforge/vrforge-meta-decryptor?style=for-the-badge&color=00C896" alt="GitHub Forks">
+  </a>
+</p>
 
 ---
 
-## 🟣 About VRForge
+## 🌌 About VRForge
 
-**VRForge Metadata Decryptor** is a Windows utility designed to help developers and researchers inspect Unity IL2CPP metadata from Android APK files.
+**VRForge Metadata Decryptor** is a Windows application designed to extract and analyze Unity IL2CPP metadata from Android APK files.
 
-Built with a focus on simplicity and functionality, VRForge provides an accessible workflow for extracting and analyzing metadata without needing to manually navigate through APK contents.
+VRForge provides a streamlined interface for developers and researchers who need to inspect application metadata and explore Unity game structures.
 
-Whether you're researching Unity applications, studying game structures, or working with your own projects, VRForge aims to make the process easier.
-
-\<p align="center">
-&#x20; \<img src=".github/assets/vrforge-preview\.png" alt="VRForge Application Preview" width="85%">
-\</p>
+<p align="center">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f30c.png?v8" width="100" alt="Milky Way">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f52e.png?v8" width="100" alt="Crystal Ball">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4a0.png?v8" width="100" alt="Diamond">
+</p>
 
 ---
 
 ## ⚡ Features
 
-- **APK Support** — Load Android APK files directly.
-- **Metadata Extraction** — Locate and extract Unity IL2CPP metadata.
-- **Metadata Analysis** — Inspect extracted metadata files.
-- **Developer Friendly** — Designed with a simple and accessible workflow.
-- **Export Support** — Save extracted files for further analysis.
-- **Windows Interface** — A straightforward desktop application.
+- 📦 **APK Import** — Load Android APK files directly.
+- 🔓 **Metadata Extraction** — Extract Unity IL2CPP metadata.
+- 🔐 **Metadata Decryption** — Support for compatible protected metadata formats.
+- 🔍 **Metadata Analysis** — Inspect extracted metadata.
+- 💾 **File Export** — Save extracted data for further analysis.
+- 🎨 **Simple Interface** — Easy-to-use Windows application.
 
 ---
 
-## 📸 Screenshots
+## 🖼️ Visual Showcase
 
-\<p align="center">   \<img src=".github/assets/screenshot-main.png" width="85%" alt="VRForge Main Interface">   \<br>   \<i>Main application interface\</i> \</p>
-
-\<p align="center">   \<img src=".github/assets/screenshot-results.png" width="85%" alt="VRForge Extraction Results">   \<br>   \<i>Metadata extraction results\</i> \</p>
+<p align="center">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png?v8" width="110" alt="Rocket">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f47e.png?v8" width="110" alt="Alien">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f916.png?v8" width="110" alt="Robot">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f30d.png?v8" width="110" alt="Earth">
+</p>
 
 ---
 
 ## 🚀 Getting Started
 
-### 1. Download
+### Download
 
-Visit the [Releases](https://github.com/vrforge/vrforge-meta-decryptor/releases) page and download the latest VRForge build.
+Get the latest version from the [Releases](https://github.com/vrforge/vrforge-meta-decryptor/releases) page.
 
-### 2. Launch
+### Installation
 
-Open `VRForge.exe` on your Windows computer.
-
-### 3. Import an APK
-
-Select or drag your Android APK into the application.
-
-### 4. Extract
-
-Start the extraction process and let VRForge process the APK.
-
-### 5. Export
-
-Find your extracted files in the output directory.
+1. Download `VRForge.exe`.
+2. Run the application.
+3. Import your Android APK.
+4. Start the extraction process.
+5. Access your exported files.
 
 ---
 
 ## 🛠️ Requirements
 
-- Windows 10 or newer
-- Android APK file
-- Additional dependencies may be required depending on enabled features.
+- Windows 10 or newer.
+- A compatible Android APK.
+- Additional dependencies depending on enabled features.
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-VRForge/
-├── .github/
-│   └── assets/
-│       ├── vrforge-banner.png
-│       ├── vrforge-preview.png
-│       ├── screenshot-main.png
-│       └── screenshot-results.png
-│
+vrforge-meta-decryptor/
 ├── src/
 ├── assets/
 ├── README.md
@@ -115,34 +107,28 @@ VRForge/
 
 VRForge is intended for educational, research, and authorized development purposes.
 
-Only analyze applications and files that you own or have permission to inspect. This project is not affiliated with Unity Technologies or Meta Platforms.
+Only inspect applications and files you own or have permission to analyze.
+
+VRForge is an independent project and is not affiliated with Unity Technologies or Meta Platforms.
 
 ---
 
-## 👨‍💻 About the Developer
+## 🌐 About VRForge
 
-\<p align="center">
-&#x20; \<img src=".github/assets/developer-avatar.png" width="120" alt="Developer Avatar">
-\</p>
+VRForge is a software project focused on building tools for VR development, application analysis, and technology exploration.
 
-\<h3 align="center">Stripes\</h3>
+Our goal is to create accessible, useful software for developers and the wider technology community.
 
-\<p align="center">
-&#x20; Independent Developer · Software Enthusiast · VR Developer
-\</p>
-
-I'm Stripes, the developer behind VRForge.
-
-I enjoy building software, experimenting with technology, exploring VR development, and creating tools that make complicated processes easier.
-
-**My goal is simple: Build useful tools, explore new ideas, and Open Source The World.**
-
----
-
-\<p align="center">
-&#x20; \<strong>VRForge\</strong>
-&#x20; \<br>
-&#x20; Built by Stripes.
-&#x20; \<br>
-&#x20; \<i>Open Source The World. 🌎\</i>
-\</p>
+<p align="center">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f31f.png?v8" width="55" alt="Star">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4bb.png?v8" width="55" alt="Laptop">
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f31f.png?v8" width="55" alt="Star">
+  <br>
+  <strong>VRForge</strong>
+  <br>
+  Built for developers. Made for exploration.
+  <br><br>
+  <a href="https://github.com/vrforge">
+    GitHub Organization
+  </a>
+</p>
