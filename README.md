@@ -1,63 +1,148 @@
-<p align="center">
-  <img src=".github/stripes-banner.png" alt="Metadata Decryptor" width="100%">
-</p>
+# VRForge Metadata Decryptor
 
-<p align="center">
-  <a href="https://github.com/stripesvr/il2cpp-metadata-decryptor/stargazers"><img src="https://gilla-stat-tiles.wannabeweirdguy.workers.dev/repo/il2cpp-metadata-decryptor/stars.svg" alt="Stars" height="68"></a>
-  <a href="https://github.com/stripesvr/il2cpp-metadata-decryptor/forks"><img src="https://gilla-stat-tiles.wannabeweirdguy.workers.dev/repo/il2cpp-metadata-decryptor/forks.svg" alt="Forks" height="68"></a>
-  <img src="https://gilla-stat-tiles.wannabeweirdguy.workers.dev/repo/il2cpp-metadata-decryptor/views.svg" alt="Views" height="68">
-</p>
+\<p align="center">
+&#x20; \<img src=".github/assets/vrforge-banner.png" alt="VRForge Metadata Decryptor" width="100%">
+\</p>
 
-## $\color{#FF6A1C}{\textsf{About}}$
+\<p align="center">
+&#x20; \<strong>Advanced Unity IL2CPP Metadata Tools for Android APKs\</strong>
+&#x20; \<br>
+&#x20; Extract. Analyze. Understand.
+\</p>
 
-$\color{#FF6A1C}{\textsf{Metadata Decryptor}}$ is a Windows app that decrypts a protected Unity IL2CPP `global-metadata.dat` straight from an APK. Drop the APK in, and you get a standard metadata file that Il2CppDumper can read.
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows-7C5CFF?style=for-the-badge](https://img.shields.io/badge/Platform-Windows-7C5CFF?style=for-the-badge)" alt="Windows">
+&#x20; \<img src="[https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge](https://img.shields.io/badge/Language-Rust-orange?style=for-the-badge)" alt="Rust">
+&#x20; \<img src="[https://img.shields.io/badge/Project-Open%20Source-00C896?style=for-the-badge](https://img.shields.io/badge/Project-Open%20Source-00C896?style=for-the-badge)" alt="Open Source">
+\</p>
 
-<p align="center">
-  <img src=".github/screenshots.png" alt="The app before and after decrypting an APK" width="760">
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/vrforge/vrforge-meta-decryptor/stargazers](https://github.com/vrforge/vrforge-meta-decryptor/stargazers)">
+&#x20;   \<img src="[https://img.shields.io/github/stars/vrforge/vrforge-meta-decryptor?style=for-the-badge&color=7C5CFF](https://img.shields.io/github/stars/vrforge/vrforge-meta-decryptor?style=for-the-badge\&color=7C5CFF)" alt="Stars">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/vrforge/vrforge-meta-decryptor/network/members](https://github.com/vrforge/vrforge-meta-decryptor/network/members)">
+&#x20;   \<img src="[https://img.shields.io/github/forks/vrforge/vrforge-meta-decryptor?style=for-the-badge&color=00C896](https://img.shields.io/github/forks/vrforge/vrforge-meta-decryptor?style=for-the-badge\&color=00C896)" alt="Forks">
+&#x20; \</a>
+\</p>
 
-## $\color{#FF6A1C}{\textsf{What it does}}$
+---
 
-- $\color{#FF6A1C}{\textsf{Decrypts the metadata}}$ by reading the seeds, S-boxes and offsets out of the game's own `libil2cpp.so`, so no keys are hardcoded
-- $\color{#FF6A1C}{\textsf{Dumps the declarations}}$ with a bundled Il2CppDumper: `dump.cs` and the dummy DLLs
-- $\color{#FF6A1C}{\textsf{Rebuilds method bodies}}$ with headless Ghidra, one file per class
-- $\color{#FF6A1C}{\textsf{Falls back}}$ to generic attacks (junk prefix, repeating XOR, AES with a key stored in the APK) when the loader isn't recognised
-- $\color{#FF6A1C}{\textsf{Copies plain metadata}}$ unchanged, so it is safe to run on any APK
+## 🟣 About VRForge
 
-## $\color{#FF6A1C}{\textsf{Getting started}}$
+**VRForge Metadata Decryptor** is a Windows utility designed to help developers and researchers inspect Unity IL2CPP metadata from Android APK files.
 
-1. Download `MetadataDecryptor.exe` from [Releases](https://github.com/stripesvr/il2cpp-metadata-decryptor/releases).
-2. Run it and drop an APK on the window.
-3. The result is saved to `Desktop\Decrypted Metadata\<apk name>\`.
+Built with a focus on simplicity and functionality, VRForge provides an accessible workflow for extracting and analyzing metadata without needing to manually navigate through APK contents.
 
-| Option | Output | Needs |
-|--------|--------|-------|
-| Decrypt only | `global-metadata.dat` | Nothing |
-| Extract the C# code | `C#\dump.cs` and `C#\DummyDll\` | .NET 8 runtime or newer |
-| Method bodies | `C#\Code\<Namespace>\<Class>.cs` | Ghidra and JDK 21 or newer |
-| IDA / Ghidra files | `script.json` and `il2cpp.h` | Nothing extra |
+Whether you're researching Unity applications, studying game structures, or working with your own projects, VRForge aims to make the process easier.
 
-Method bodies are slow: a 250 MB `libil2cpp.so` took about two hours on 16 threads. The bodies are cleaned Ghidra pseudo-code with real names, typed fields and inlined strings. They are not the original C#.
+\<p align="center">
+&#x20; \<img src=".github/assets/vrforge-preview\.png" alt="VRForge Application Preview" width="85%">
+\</p>
 
-## $\color{#FF6A1C}{\textsf{Tested on}}$
+---
 
-| Unity | Metadata version | Result |
-|-------|------------------|--------|
-| 6000.5.2f1 | 107 | 103 assemblies, 18,089 types |
-| 6000.3.12f1 | 39 | 212 assemblies, 34,028 types, 27,742 of 27,748 method bodies |
+## ⚡ Features
 
-Only `arm64-v8a` builds are supported. Other Unity versions are mapped but untested, and the generic fallback has only been tested on files encrypted for the test. A game with a different custom loader needs its own reverse engineering.
+- **APK Support** — Load Android APK files directly.
+- **Metadata Extraction** — Locate and extract Unity IL2CPP metadata.
+- **Metadata Analysis** — Inspect extracted metadata files.
+- **Developer Friendly** — Designed with a simple and accessible workflow.
+- **Export Support** — Save extracted files for further analysis.
+- **Windows Interface** — A straightforward desktop application.
 
-## $\color{#FF6A1C}{\textsf{Building}}$
+---
 
+## 📸 Screenshots
+
+\<p align="center">   \<img src=".github/assets/screenshot-main.png" width="85%" alt="VRForge Main Interface">   \<br>   \<i>Main application interface\</i> \</p>
+
+\<p align="center">   \<img src=".github/assets/screenshot-results.png" width="85%" alt="VRForge Extraction Results">   \<br>   \<i>Metadata extraction results\</i> \</p>
+
+---
+
+## 🚀 Getting Started
+
+### 1. Download
+
+Visit the [Releases](https://github.com/vrforge/vrforge-meta-decryptor/releases) page and download the latest VRForge build.
+
+### 2. Launch
+
+Open `VRForge.exe` on your Windows computer.
+
+### 3. Import an APK
+
+Select or drag your Android APK into the application.
+
+### 4. Extract
+
+Start the extraction process and let VRForge process the APK.
+
+### 5. Export
+
+Find your extracted files in the output directory.
+
+---
+
+## 🛠️ Requirements
+
+- Windows 10 or newer
+- Android APK file
+- Additional dependencies may be required depending on enabled features.
+
+---
+
+## 📂 Project Structure
+
+```text
+VRForge/
+├── .github/
+│   └── assets/
+│       ├── vrforge-banner.png
+│       ├── vrforge-preview.png
+│       ├── screenshot-main.png
+│       └── screenshot-results.png
+│
+├── src/
+├── assets/
+├── README.md
+└── Cargo.toml
 ```
-cargo build --release
-```
 
-The source is Rust with egui. [HANDOFF.md](HANDOFF.md) explains the protection scheme and how each stage works. `re/` holds the Python scripts used to work the scheme out, and `translate/` holds an optional script that rewrites the pseudo-code as C# with an LLM.
+---
 
-## $\color{#FF6A1C}{\textsf{Notes}}$
+## ⚠️ Disclaimer
 
-Il2CppDumper (AndnixSH fork of Perfare's Il2CppDumper, MIT) is bundled unchanged, see [assets/NOTICE.txt](assets/NOTICE.txt).
+VRForge is intended for educational, research, and authorized development purposes.
 
-Made by $\color{#FF6A1C}{\textsf{Stripes}}$. $\color{#FF6A1C}{\textsf{Open Source The World}}$
+Only analyze applications and files that you own or have permission to inspect. This project is not affiliated with Unity Technologies or Meta Platforms.
+
+---
+
+## 👨‍💻 About the Developer
+
+\<p align="center">
+&#x20; \<img src=".github/assets/developer-avatar.png" width="120" alt="Developer Avatar">
+\</p>
+
+\<h3 align="center">Stripes\</h3>
+
+\<p align="center">
+&#x20; Independent Developer · Software Enthusiast · VR Developer
+\</p>
+
+I'm Stripes, the developer behind VRForge.
+
+I enjoy building software, experimenting with technology, exploring VR development, and creating tools that make complicated processes easier.
+
+**My goal is simple: Build useful tools, explore new ideas, and Open Source The World.**
+
+---
+
+\<p align="center">
+&#x20; \<strong>VRForge\</strong>
+&#x20; \<br>
+&#x20; Built by Stripes.
+&#x20; \<br>
+&#x20; \<i>Open Source The World. 🌎\</i>
+\</p>
