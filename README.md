@@ -4,6 +4,8 @@
   🌌 👾 💻 🔮 ⚡ 🪐
 </p>
 
+<h1 align="center">VRForge Metadata Decryptor</h1>
+
 <p align="center">
   <strong>Unity IL2CPP Metadata Extraction & Analysis</strong>
   <br>
@@ -60,19 +62,24 @@ VRForge provides a streamlined interface for developers and researchers who need
 
 ---
 
-## 🚀 Getting Started
+## 📥 Download
 
-### Download
+<p align="center">
+  🚀 **VRForge Metadata Decryptor**
+  <br>
+  Download the latest release below.
+  <br><br>
+  <a href="https://github.com/vrforgemods/vrforge-meta-decryptor/releases/tag/decryptor">
+    <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-7C5CFF?style=for-the-badge&logo=github" alt="Download Latest Release">
+  </a>
+</p>
 
-Get the latest version from the [Releases](https://github.com/vrforgemods/vrforge-meta-decryptor/releases) page.
+**Installation**
 
-### Installation
-
-1. Download `VRForge.exe`.
-2. Run the application.
-3. Import your Android APK.
-4. Start the extraction process.
-5. Access your exported files.
+1. Open the release page.
+2. Download the available release file.
+3. Run the application.
+4. Follow the application instructions.
 
 ---
 
